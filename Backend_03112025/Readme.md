@@ -6,6 +6,11 @@ A clean, modular, and production-ready **Todo Application Backend** built using 
 This backend is designed with industry-standard practices such as App Factory Pattern, Blueprints, RESTX documentation, JWT authentication, and clean service-layer architecture.  
 
 ---
+
+# **🔗 Live: [https://master-todo-app-xf4p.vercel.app/](https://master-todo-app-xf4p.vercel.app/)**
+
+
+---
 ## 🚀 Features
 
   
@@ -75,89 +80,49 @@ This backend is designed with industry-standard practices such as App Factory Pa
   
 
 ```
-
 Backend_03112025
-
 ├── app/
-
 │   ├── models/
-
 │   │   ├── auth_models.py
-
 │   │   └── todo_model.py
-
 │   ├── routes/
-
 │   │   ├── auth.py
-
 │   │   ├── home.py
-
 │   │   └── todo.py
-
 │   ├── schemas/
-
 │   │   ├── auth_schema.py
-
 │   │   └── todo_schema.py
-
 │   ├── services/
-
 │   │   ├── auth_service.py
-
 │   │   └── todo_service.py
-
 │   ├── swagger_models/
-
 │   │   ├── auth_models.py
-
 │   │   └── todo_models.py
-
 │   ├── utils/
-
 │   │   ├── otp_generator.py
-
 │   │   ├── send_email.py
-
 │   │   └── time_conversion.py
-
 │   ├── **init**.py
-
 │   ├── config.py
-
 │   ├── errors.py
-
 │   └── extensions.py
-
 ├── migrations/
-
 ├── requirements.txt
-
 ├── run.py
-
 ├── vercel.json
-
 └── .gitignore 
-
 ```
 
   This structure follows a clean separation of concerns:  
 
 - **routes/** → Request handlers  
-
 - **services/** → Business logic  
-
 - **models/** → Database models  
-
 - **schemas/** → Marshmallow validation  
-
 - **swagger_models/** → API documentation  
-
 - **utils/** → Utility helpers  
-
 - **extensions.py** → All Flask extensions initialized in one place  
-
 - **errors.py** → Global API error handling    
-
 ---
 ## ⚙️ Installation & Setup
 
@@ -165,11 +130,8 @@ Backend_03112025
 ### **1️⃣ Clone the Repository**
 
 ```sh
-
-git clone https://github.com/<your-username>/Master_Todo_Backend.git
-
-cd Master_Todo_Backend
-
+git clone https://github.com/sachinsaini7870/Master_Todo_App.git
+cd Master_Todo_App/Backend_03112025
 ````
 
   
@@ -177,9 +139,7 @@ cd Master_Todo_Backend
 
   
 ```sh
-
 python -m venv venv
-
 ```
 
 Activate it:  
@@ -188,27 +148,21 @@ Activate it:
 **Windows** 
 
 ```sh
-
 venv\Scripts\activate
-
 ```
 
 
 **Mac / Linux** 
 
 ```sh
-
 source venv/bin/activate
-
 ```
  
 
 ### **3️⃣ Install Dependencies**  
 
 ```sh
-
 pip install -r requirements.txt
-
 ```
  
 ---
@@ -251,17 +205,13 @@ REACT_APP_FRONT_URL=http://localhost:3000
 ### **1️⃣ Create Database**
   
 ```sql
-
 CREATE DATABASE todo_db;
-
 ```
 
 ### **2️⃣ Run Migrations**  
 
 ```sh
-
 flask db upgrade
-
 ```
 
   
@@ -273,9 +223,7 @@ flask db upgrade
 Start the application:
 
 ```sh
-
 python run.py
-
 ```
 
   
@@ -283,9 +231,7 @@ python run.py
 Server will run at:  
 
 ```
-
 http://localhost:5000
-
 ```
 
   
@@ -293,9 +239,7 @@ http://localhost:5000
 Swagger Docs: 
 
 ```
-
-http://localhost:5000/docs
-
+http://localhost:5000/api/docs
 ```
  
 ---
@@ -304,9 +248,7 @@ http://localhost:5000/docs
   
 
 ```
-
-http://localhost:5000/api
-
+http://localhost:5000
 ```
 
   All API endpoints start from this base. 
@@ -354,24 +296,17 @@ http://localhost:5000/api
 Provided via **Flask-RESTX**: 
 
 ```
-
 http://localhost:5000/api/docs
-
 ```
 
   
 This includes: 
 
 * Models
-
 * Payload schema
-
 * All endpoints
-
 * Automatic validation
-
 * Live API tester  
-
 ---
 ## ☁️ Deployment Notes
   
@@ -379,17 +314,11 @@ This includes:
 This backend is compatible with:
 
 * Vercel (via vercel.json)
-
 * Render
-
 * Railway
-
 * AWS EC2
-
 * Docker
-
-* VPS hosting
-  
+* VPS hosting  
 
 Ensure:  
 

@@ -1,5 +1,8 @@
 # 📌 **Todo App – React Frontend (Data Router, Axios, Auth, Filtering, OTP)**
 
+
+# **🔗 Live: [https://master-todo-app.vercel.app/](https://master-todo-app.vercel.app/)**
+
 A full-featured **Todo Application Frontend** built using **React**, **React Router DOM (Data Router)**, **Axios**, **Date-Fns** and modern architecture patterns.  
 This app implements:
 
@@ -98,8 +101,8 @@ This structure keeps routing, API logic, components, and pages logically separat
 ### 1️⃣ Clone the repository
 
 ```sh
-git clone https://github.com/sachinsaini7870/YOUR_REPO.git
-cd YOUR_REPO
+git clone https://github.com/sachinsaini7870/Master_Todo_App.git
+cd Master_Todo_App/frontend_14112025
 ```
 
 ### 2️⃣ Install dependencies
